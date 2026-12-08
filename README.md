@@ -1,4 +1,4 @@
-# Albania — Restaurante Campestre · albaniarestaurante.com
+# Albania — Restaurante Campestre · www.albaniarestaurante.com
 
 Sitio estático (sin build, sin frameworks, sin dependencias) del Restaurante
 Albania Campestre — Ginebra y Santa Elena, Valle del Cauca.
@@ -55,10 +55,9 @@ netlify.toml                      Publicación, redirecciones y cabeceras
 
 ## Estado
 
-Todas las páginas llevan `<meta name="robots" content="noindex, follow">`.
-**Se levanta el `noindex` cuando el restaurante confirme por escrito la carta
-vigente**, ya que publicar precios equivocados es un riesgo comercial y legal.
-`robots.txt` ya queda configurado para ese momento.
+Sitio unico del restaurante: **https://www.albaniarestaurante.com** (8-dic-2026, orden de la Autoridad).
+Indexable (sin `noindex`). `albaniarestaurante.com` (sin www) y `albaniarestaurante.co` redirigen aqui con 301.
+Una sola web concentra enlaces, resenas y autoridad en un unico sitio y evita contenido duplicado.
 
 ## Publicación
 

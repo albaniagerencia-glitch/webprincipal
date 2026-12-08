@@ -1,10 +1,6 @@
-# albaniarestaurante.com
-# El sitio está publicado pero aún en validación de contenido:
-# cada página lleva <meta name="robots" content="noindex, follow">.
-# Se permite el rastreo para que los buscadores lean esa directiva.
-# Al levantar el noindex, este archivo ya queda listo.
+# www.albaniarestaurante.com — sitio unico (el dominio .co y la variante sin www redirigen aqui con 301)
 User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://albaniarestaurante.com/sitemap.xml
+Sitemap: https://www.albaniarestaurante.com/sitemap.xml
