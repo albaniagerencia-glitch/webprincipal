@@ -3,13 +3,6 @@
   publish = "."
   command = ""
 
-# Dominio unico para SEO: todo lo que llegue sin www se envia a www (301, conserva la ruta).
-[[redirects]]
-  from = "https://albaniarestaurante.com/*"
-  to = "https://www.albaniarestaurante.com/:splat"
-  status = 301
-  force = true
-
 # Rutas heredadas del sitio anterior (albaniarestaurante.co) y variantes comunes.
 [[redirects]]
   from = "/reservas"
