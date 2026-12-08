@@ -55,10 +55,9 @@ netlify.toml                      Publicación, redirecciones y cabeceras
 
 ## Estado
 
-Todas las páginas llevan `<meta name="robots" content="noindex, follow">`.
-**Se levanta el `noindex` cuando el restaurante confirme por escrito la carta
-vigente**, ya que publicar precios equivocados es un riesgo comercial y legal.
-`robots.txt` ya queda configurado para ese momento.
+Sitio unico del restaurante: **https://albaniarestaurante.com** (8-dic-2026, orden de la Autoridad; pendiente moverlo a la forma con www en Netlify).
+Indexable (sin `noindex`). `albaniarestaurante.co` y `www` redirigen aqui con 301.
+Una sola web concentra enlaces, resenas y autoridad y evita contenido duplicado.
 
 ## Publicación
 

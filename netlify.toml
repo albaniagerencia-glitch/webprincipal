@@ -29,6 +29,48 @@
   to = "/reserva/"
   status = 301
 
+# Paginas del motor de reservas del sitio .co (ya no existe)
+[[redirects]]
+  from = "/appointment-cancellation-confirmation"
+  to = "/reserva/"
+  status = 301
+[[redirects]]
+  from = "/appointment-cancellation-confirmation/"
+  to = "/reserva/"
+  status = 301
+[[redirects]]
+  from = "/appointment-reschedule"
+  to = "/reserva/"
+  status = 301
+[[redirects]]
+  from = "/appointment-reschedule/"
+  to = "/reserva/"
+  status = 301
+[[redirects]]
+  from = "/bookingpress-complete-payment"
+  to = "/reserva/"
+  status = 301
+[[redirects]]
+  from = "/bookingpress-complete-payment/"
+  to = "/reserva/"
+  status = 301
+[[redirects]]
+  from = "/cancel-appointment"
+  to = "/reserva/"
+  status = 301
+[[redirects]]
+  from = "/cancel-appointment/"
+  to = "/reserva/"
+  status = 301
+[[redirects]]
+  from = "/cancel-payment"
+  to = "/reserva/"
+  status = 301
+[[redirects]]
+  from = "/cancel-payment/"
+  to = "/reserva/"
+  status = 301
+
 [[headers]]
   for = "/*"
   [headers.values]
